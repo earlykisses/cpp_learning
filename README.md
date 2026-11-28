@@ -64,6 +64,7 @@ This is my learning of c++ and coding on leetcode
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/earlykisses/cpp_learning/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0507-perfect-number](https://github.com/earlykisses/cpp_learning/tree/main/0507-perfect-number/) | Easy |
 | [0836-rectangle-overlap](https://github.com/earlykisses/cpp_learning/tree/main/0836-rectangle-overlap/) | Easy |
+| [3360-stone-removal-game](https://github.com/earlykisses/cpp_learning/tree/main/3360-stone-removal-game/) | Easy |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/earlykisses/cpp_learning/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
 | [3870-count-commas-in-range](https://github.com/earlykisses/cpp_learning/tree/main/3870-count-commas-in-range/) | Easy |
 | [3871-count-commas-in-range-ii](https://github.com/earlykisses/cpp_learning/tree/main/3871-count-commas-in-range-ii/) | Medium |
@@ -228,6 +229,7 @@ This is my learning of c++ and coding on leetcode
 | [0054-spiral-matrix](https://github.com/earlykisses/cpp_learning/tree/main/0054-spiral-matrix/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/earlykisses/cpp_learning/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/earlykisses/cpp_learning/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [3360-stone-removal-game](https://github.com/earlykisses/cpp_learning/tree/main/3360-stone-removal-game/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
