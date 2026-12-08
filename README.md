@@ -35,6 +35,7 @@ This is my learning of c++ and coding on leetcode
 | [1838-frequency-of-the-most-frequent-element](https://github.com/earlykisses/cpp_learning/tree/main/1838-frequency-of-the-most-frequent-element/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/earlykisses/cpp_learning/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/earlykisses/cpp_learning/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
+| [2256-minimum-average-difference](https://github.com/earlykisses/cpp_learning/tree/main/2256-minimum-average-difference/) | Medium |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/earlykisses/cpp_learning/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [3483-unique-3-digit-even-numbers](https://github.com/earlykisses/cpp_learning/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/earlykisses/cpp_learning/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
@@ -220,6 +221,7 @@ This is my learning of c++ and coding on leetcode
 | [1004-max-consecutive-ones-iii](https://github.com/earlykisses/cpp_learning/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/earlykisses/cpp_learning/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/earlykisses/cpp_learning/tree/main/1838-frequency-of-the-most-frequent-element/) | Medium |
+| [2256-minimum-average-difference](https://github.com/earlykisses/cpp_learning/tree/main/2256-minimum-average-difference/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
