@@ -148,6 +148,7 @@ This is my learning of c++ and coding on leetcode
 | [1021-remove-outermost-parentheses](https://github.com/earlykisses/cpp_learning/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/earlykisses/cpp_learning/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/earlykisses/cpp_learning/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
+| [1844-replace-all-digits-with-characters](https://github.com/earlykisses/cpp_learning/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/earlykisses/cpp_learning/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/earlykisses/cpp_learning/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Dynamic Programming
